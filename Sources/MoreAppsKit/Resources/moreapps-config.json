@@ -1,0 +1,79 @@
+{
+  "sortOrder": "newest",
+  "pinnedBundleIDs": [
+    "cn.qidoqi.sometimes",
+    "com.zhangzhong.HexHiveLaunch",
+    "us.appby.achievement",
+    "com.privatesoft.distanceAreaMeasure",
+    "us.appby.AMapMeasure"
+  ],
+  "excludedBundleIDs": [],
+  "limit": 20,
+  "cacheHours": 24,
+  "subtitles": {
+    "cn.qidoqi.sometimes": {
+      "zh-Hans": "偶尔用到的小工具，创意手机小工具集合",
+      "en": "Creative collection of tools"
+    },
+    "com.zhangzhong.HexHiveLaunch": {
+      "zh-Hans": "蜂巢手势・时空面板・一键直达",
+      "en": "Gesture Smart Panels One Tap"
+    },
+    "us.appby.achievement": {
+      "zh-Hans": "游戏化的学习方法，成为更好的自己",
+      "en": "Todolist & Habit building"
+    },
+    "com.privatesoft.distanceAreaMeasure": {
+      "zh-Hans": "在卫星地图上直接测量土地面积和距离",
+      "en": "Measure area / distance on map"
+    },
+    "us.appby.AMapMeasure": {
+      "zh-Hans": "在清晰的卫星图上自由测量距离与面积",
+      "en": "Measure area / distance on map"
+    },
+    "us.appby.planimeterLite": {
+      "zh-Hans": "在卫星地图上直接测量土地面积和距离",
+      "en": "Measure area / distance on map"
+    },
+    "com.zhangzhong.Calc24": {
+      "zh-Hans": "滑动连线，轻松算出24点",
+      "en": "Swipe to solve 24 math puzzles"
+    },
+    "com.zhangzhong.HandShadows": {
+      "zh-Hans": "陪伴儿女成长的亲子互动游戏",
+      "en": "Educational Parent-Child Game"
+    },
+    "us.appby.PictureMeasure": {
+      "zh-Hans": "在图片上量尺寸",
+      "en": "Measure on photos"
+    },
+    "us.appby.dotpitch": {
+      "zh-Hans": "放大看清小字",
+      "en": "Magnifier for small print"
+    },
+    "us.appby.kuibu": {
+      "zh-Hans": "用数据管理你的生活",
+      "en": "Manage your life by numbers"
+    },
+    "us.appby.redbox": {
+      "zh-Hans": "手机上的多种实用小工具",
+      "en": "Many useful tools on your phon"
+    },
+    "us.appby.gpxbuilder": {
+      "zh-Hans": "GPX 轨迹工具",
+      "en": "GPX track toolkit"
+    },
+    "us.appby.ArtMap": {
+      "zh-Hans": "艺术地图",
+      "en": "Art map"
+    }
+  },
+  "_说明": [
+    "sortOrder：newest = 按最近更新时间从新到旧（默认），oldest = 从旧到新。置顶的 App 不受影响。",
+    "pinnedBundleIDs：想固定在列表最前面的 App，按数组顺序排列，填 bundleID。没列出的 App 自动按 sortOrder 跟在后面。",
+    "excludedBundleIDs：不希望出现在列表里的 App，比如半成品或马甲包。当前 App 会自动排除，不用写这里。",
+    "limit：最多展示几个。",
+    "cacheHours：作品数据缓存多少小时，默认 24；改成 0 则每次进页面都重新拉（调试排序时方便）。",
+    "subtitles：按 bundleID 写一句话副标题。可以直接写字符串（所有语言通用），也可以写成对象按语言分开，如 {\"zh-Hans\": \"手势快捷启动\", \"en\": \"Gesture-based launcher\"}；语言标识用 zh-Hans / zh-Hant / en / ja 这类。选择顺序：完整标识 → zh-Hans → zh → 通用字符串。都没配的 App 自动用 App Store 分类。"
+  ]
+}

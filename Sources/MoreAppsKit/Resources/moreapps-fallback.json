@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-07",
+  "items": [
+    {
+      "appStoreID": "983873587",
+      "bundleID": "us.appby.planimeterLite",
+      "name": "地图测量尺体验版",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/0f/5b/bb0f5bb0-b968-2259-d5c1-844e3fc5c606/AppIconLite-0-0-1x_U007epad-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id983873587",
+      "genre": "Utilities",
+      "updatedTimestamp": 1796295075
+    },
+    {
+      "appStoreID": "476039389",
+      "bundleID": "com.privatesoft.distanceAreaMeasure",
+      "name": "地图测量尺专业版",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/18/bf/8b18bf14-3282-a31d-07c3-13f119531900/AppIconPro-0-0-1x_U007epad-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id476039389",
+      "genre": "Utilities",
+      "updatedTimestamp": 1796293838
+    },
+    {
+      "appStoreID": "6834296335",
+      "bundleID": "cn.qidoqi.sometimes",
+      "name": "偶用",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/7f/40/da7f4054-0a94-e4ce-48dc-adf48caf60c1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id6834296335",
+      "genre": "Utilities",
+      "updatedTimestamp": 1796209941
+    },
+    {
+      "appStoreID": "1051212505",
+      "bundleID": "us.appby.achievement",
+      "name": "我的小目标 - My Goals",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/68/fb/b268fba7-b8c1-5186-ba21-9b45314ad531/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1051212505",
+      "genre": "Productivity",
+      "updatedTimestamp": 1796123679
+    },
+    {
+      "appStoreID": "6807063546",
+      "bundleID": "com.zhangzhong.Calc24",
+      "name": "划线算24点 - 数学益智游戏",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/e7/b1/cbe7b197-a407-f89a-4611-eb533429334c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id6807063546",
+      "genre": "Education",
+      "updatedTimestamp": 1791926080
+    },
+    {
+      "appStoreID": "6800564595",
+      "bundleID": "com.zhangzhong.HandShadows",
+      "name": "手影游戏 - 锻炼手脑协调的手指游戏",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/b1/ae/9bb1ae0e-7d95-06cd-33e4-d4ff932fa426/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id6800564595",
+      "genre": "Reference",
+      "updatedTimestamp": 1790594013
+    },
+    {
+      "appStoreID": "6805859240",
+      "bundleID": "com.zhangzhong.HexHiveLaunch",
+      "name": "蜂巢启动 - 手势快捷启动器",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/3d/e4/a33de4de-202b-6a6f-493f-91f967ed90b1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id6805859240",
+      "genre": "Productivity",
+      "updatedTimestamp": 1789872677
+    },
+    {
+      "appStoreID": "1250815924",
+      "bundleID": "us.appby.AMapMeasure",
+      "name": "测距测面积 - 上帝视角丈量天下土地",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/c1/3b/d9c13b00-5708-f5fb-bd7d-00f5b8553820/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1250815924",
+      "genre": "Utilities",
+      "updatedTimestamp": 1784207191
+    },
+    {
+      "appStoreID": "1494266625",
+      "bundleID": "us.appby.kuibu",
+      "name": "跬步 - 生活加减法",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/8d/2f/ba8d2f8a-d43e-4074-b6ed-89d590b2816f/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1494266625",
+      "genre": "Utilities",
+      "updatedTimestamp": 1585805061
+    },
+    {
+      "appStoreID": "1343107741",
+      "bundleID": "us.appby.dotpitch",
+      "name": "卡卡放大镜",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/78/1d/de781dc6-e3c7-3a50-ba00-760e0712d09f/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1343107741",
+      "genre": "Utilities",
+      "updatedTimestamp": 1576755282
+    },
+    {
+      "appStoreID": "1473577627",
+      "bundleID": "us.appby.redbox",
+      "name": "红色工具箱",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/21/eb/85/21eb853d-b343-f317-8b1f-3a82754a3779/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1473577627",
+      "genre": "Utilities",
+      "updatedTimestamp": 1575900329
+    },
+    {
+      "appStoreID": "1440462856",
+      "bundleID": "us.appby.ArtMap",
+      "name": "ArtMap - Use map as wallpaper",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/50/19/57/501957b8-20e3-4d37-7e1a-cda9b6c753e7/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1440462856",
+      "genre": "Utilities",
+      "updatedTimestamp": 1574929206
+    },
+    {
+      "appStoreID": "938037644",
+      "bundleID": "us.appby.gpxbuilder",
+      "name": "世界迷雾助手--GPX生成器",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/07/72/5c/07725c75-7725-917d-3be7-b918062a5ec0/mzl.vxxttdxx.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id938037644",
+      "genre": "Navigation",
+      "updatedTimestamp": 1502041389
+    },
+    {
+      "appStoreID": "1139705071",
+      "bundleID": "us.appby.PictureMeasure",
+      "name": "图片尺 - 通过图片快速计算面积和距离",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/4b/ad/e4/4bade47c-e3be-e2c3-99a3-d5286807181f/mzl.rofamafp.png/200x200bb.jpg",
+      "storeURL": "https://apps.apple.com/cn/app/id1139705071",
+      "genre": "Utilities",
+      "updatedTimestamp": 1472872738
+    }
+  ]
+}
